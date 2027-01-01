@@ -1,0 +1,114 @@
+[
+  {
+    "event": "SQLCon 2027",
+    "url": "https://sqlcon.us/",
+    "start": "2027-03-08",
+    "end": "2027-03-12",
+    "location": "Atlanta, Georgia, United States",
+    "sessions": [
+      {
+        "title": "GitHub Guardrails for Data Professionals Working with AI"
+      }
+    ]
+  },
+  {
+    "event": "PASS Data Community Summit 2026",
+    "url": "https://passdatacommunitysummit.com/west/",
+    "start": "2026-11-09",
+    "end": "2026-11-11",
+    "location": "Seattle, Washington, United States",
+    "sessions": [
+      {
+        "title": "The Automation Engine for Modern DBAs and DBREs Using GitHub",
+        "url": "https://passdatacommunitysummit.com/west/sessions/#session-1483",
+        "slides": "https://docs.google.com/presentation/d/1JJ0HPZEEd1DIkpLqkRlEVI146x6n3LLK5lBYLBQ0Z_c/edit?usp=sharing",
+        "repo": "https://github.com/amyabelsql/PASS_2026"
+      },
+      {
+        "title": "7 Simple Strategies to Combat Imposter Syndrome",
+        "url": "https://passdatacommunitysummit.com/west/sessions/#session-1487",
+        "slides": "https://docs.google.com/presentation/d/1iqNhGS9RiUhTgiRpgV1IgEPKUCelPM2zdyTmI-8-CgQ/edit?usp=sharing"
+      },
+      {
+        "title": "Webinar: GitHub Guardrails for DBAs and DBREs in the Age of AI",
+        "slides": "https://docs.google.com/presentation/d/1EiGjURFESQHiKv_kgYTZxf2JSxQBtTFKK8owpEPyv88/edit?usp=sharing",
+        "repo": "https://github.com/amyabelsql/Pass_Summit_webinar_2026"
+      }
+    ]
+  },
+  {
+    "event": "PNW Day of Data 2026",
+    "url": "https://dayofdata.org/2026-11-07-dayofdata1149/",
+    "start": "2026-11-06",
+    "end": "2026-11-07",
+    "location": "Vancouver, Washington, United States",
+    "sessions": [
+      {
+        "title": "GitHub, Automation, and a Little Bit of Chaos",
+        "repo": "https://github.com/amyabelsql/DayOfData_Portland_2026"
+      }
+    ]
+  },
+  {
+    "event": "Boston Data and AI Saturday 2026",
+    "url": "https://dayofdata.org/boston/",
+    "start": "2026-10-03",
+    "end": "2026-10-03",
+    "location": "Burlington, Massachusetts, United States",
+    "sessions": [
+      {
+        "title": "Creative GitHub Strategies for the Modern Database Professional",
+        "repo": "https://github.com/amyabelsql/DayOfData_Boston_2026"
+      }
+    ]
+  },
+  {
+    "event": "Day of Data SLC 2026",
+    "url": "https://www.utahgeekevents.com/",
+    "start": "2026-09-19",
+    "end": "2026-09-19",
+    "location": "Salt Lake City, Utah, United States"
+  },
+  {
+    "event": "SQLBits 2026",
+    "url": "https://sqlbits.com/",
+    "start": "2026-04-22",
+    "end": "2026-04-25",
+    "location": "Newport, United Kingdom",
+    "sessions": [
+      {
+        "title": "Creative GitHub Strategies for the Modern Database Professional",
+        "url": "https://sqlbits.com/sessions/event2026/Creative_GitHub_Strategies_for_the_Modern_Database_Professional"
+      },
+      {
+        "title": "DBA Horror Stories and Practical Advice for Surviving Your Worst Day",
+        "url": "https://sqlbits.com/sessions/event2026/DBA_Horror_Stories_and_Practical_Advice_for_Surviving_Your_Worst_Day"
+      },
+      {
+        "title": "7 Simple Strategies to Combat Imposter Syndrome",
+        "url": "https://sqlbits.com/sessions/event2026/7_Simple_Strategies_to_Combat_Imposter_Syndrome"
+      }
+    ]
+  },
+  {
+    "event": "SQL Saturday Oregon/SW Washington 2025",
+    "url": "https://sqlsaturday.com/2025-11-15-sqlsaturday1130/",
+    "start": "2025-11-15",
+    "end": "2025-11-15",
+    "location": "Vancouver, Washington, United States"
+  },
+  {
+    "event": "EightKB August 2024",
+    "url": "https://eightkb.online/",
+    "start": "2024-08-08",
+    "end": "2024-08-08",
+    "location": "Online"
+  },
+  {
+    "event": "SQL Saturday Salt Lake City 2024",
+    "url": "https://sqlsaturday.com/2024-04-05-sqlsaturday1059/",
+    "start": "2024-04-05",
+    "end": "2024-04-05",
+    "location": "Sandy, Utah, United States"
+  }
+]
